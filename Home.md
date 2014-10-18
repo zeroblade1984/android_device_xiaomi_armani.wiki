@@ -12,6 +12,6 @@ Spanish: [htcmania.com](http://www.htcmania.com/showthread.php?t=893300)
 
 **Authors:**
 
-Kra1o5 at xda-developers and htcmania
+Kra1o5 @ xda-developers & htcmania
 
-jsevi83 at xda-developers and htcmania
+jsevi83 @ xda-developers & htcmania
