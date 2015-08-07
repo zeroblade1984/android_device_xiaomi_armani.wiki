@@ -8,9 +8,9 @@
 * Best of all, to ALL who donated and supported my Projects, without your generous help guys we won't see this day happen
 
 # Sources
-For ROM Base: https://github.com/temasek
-For Device Tree and Blobs: https://github.com/armani-dev
-For kernel: https://github.com/zeroblade1984/armani_kernel
+* For ROM Base: https://github.com/temasek
+* For Device Tree and Blobs: https://github.com/armani-dev
+* For kernel: https://github.com/zeroblade1984/armani_kernel
 
 # How to install
 **COMING FROM ANOTHER ROM**
