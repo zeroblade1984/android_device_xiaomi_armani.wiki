@@ -4,6 +4,7 @@
 * fuxmen of XDA for being such a wonderful and generous guy
 * All my testers who have been the foundation of every work I do
 * All Devs who contributed time and effort to make CM better
+* Temasek and arter97
 * My Family despite the shortcomings in life they still love me
 * Best of all, to ALL who donated and supported my Projects, without your generous help guys we won't see this day happen
 
