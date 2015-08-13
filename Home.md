@@ -1,8 +1,8 @@
-### Unofficial CM12.1 Temasek Nightlies for Armani
+# Unofficial CM12.1 Temasek Nightlies for Armani
 
 ***
 
-# Credits:
+### Credits:
 * God All mighty
 * Armani-Devs for device bringup
 * fuxmen of XDA for being such a wonderful and generous guy
@@ -14,12 +14,12 @@
 * My Family despite the shortcomings in life they still love me
 * Best of all, to ALL who donated and supported my Projects, without your generous help guys we won't see this day happen
 
-# Sources
+### Sources
 * For ROM Base: https://github.com/temasek
 * For Device Tree and Blobs: https://github.com/armani-dev
 * For kernel: https://github.com/zeroblade1984/armani_kernel
 
-# How to install
+### How to install
 **COMING FROM ANOTHER ROM**
 * Grab your Builds from the download page also check on [here](http://forum.xda-developers.com/android/software/app-minimal-gapps-gapps-lp-20150107-1-t2997368) for latest GAPPS(required to use this package)
 * Upon finishing all downloads reboot to recovery(recommended recovery is TWRP)
@@ -41,7 +41,7 @@
 
 ***
 
-# DOWNLOADS AND CHANGELOGS
+### DOWNLOADS AND CHANGELOGS
 
 ### August 13, 2015
 * Sync with Google 5.1.1_r13
