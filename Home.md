@@ -1,4 +1,4 @@
-### Unofficial CM12.1 Temasek Nightlies for Xiaomi Redmi 1s
+### Unofficial CM12.1 Temasek Nightlies for Armani
 
 ***
 
