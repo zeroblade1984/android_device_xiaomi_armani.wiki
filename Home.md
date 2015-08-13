@@ -39,6 +39,12 @@
 
 # DOWNLOADS AND CHANGELOGS
 
+### August 13, 2015
+* Sync with Google 5.1.1_r13
+* full change log can be found [here](https://github.com/temasek/Changelogs/commits/cm-12.1)
+
+Download from [here](https://www.androidfilehost.com/?fid=24052804347792942)<br>
+
 ### August 11, 2015
 * Temasek v15.6
 * full change log can be found [here](https://github.com/temasek/Changelogs/commits/cm-12.1)
