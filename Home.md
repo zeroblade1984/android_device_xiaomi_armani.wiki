@@ -1,3 +1,7 @@
+### Unofficial CM12.1 Temasek Nightlies for Xiaomi Redmi 1s
+
+***
+
 # Credits:
 * God All mighty
 * Armani-Devs for device bringup
