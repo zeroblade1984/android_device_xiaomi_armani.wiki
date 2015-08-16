@@ -43,6 +43,13 @@
 
 ### DOWNLOADS AND CHANGELOGS
 
+### August 16, 2015
+* Removed Smart Cover from settings (we don't use it)
+* Some small device tree updates
+* full change log can be found [here](https://github.com/temasek/Changelogs/commits/cm-12.1)
+
+Download from [here](https://www.androidfilehost.com/?fid=24052804347794639)<br>
+
 ### August 13, 2015
 * Sync with Google 5.1.1_r13
 * full change log can be found [here](https://github.com/temasek/Changelogs/commits/cm-12.1)
