@@ -43,6 +43,12 @@
 
 ### DOWNLOADS AND CHANGELOGS
 
+### August 18, 2015
+* This is just a reboot of the previous release
+* full change log can be found [here](https://github.com/temasek/Changelogs/commits/cm-12.1)
+
+Download from [here](https://www.androidfilehost.com/?fid=24052804347795691)<br>
+
 ### August 16, 2015
 * Removed Smart Cover from settings (we don't use it)
 * Some small device tree updates
