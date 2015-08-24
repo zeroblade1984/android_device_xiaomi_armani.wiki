@@ -43,6 +43,12 @@
 
 ### DOWNLOADS AND CHANGELOGS
 
+### August 24, 2015
+* Temasek v16
+* full change log can be found [here](https://github.com/temasek/Changelogs/commits/cm-12.1)
+
+Download from [here](https://www.androidfilehost.com/?fid=24052804347800167)<br>
+
 ### August 18, 2015
 * This is just a reboot of the previous release
 * full change log can be found [here](https://github.com/temasek/Changelogs/commits/cm-12.1)
