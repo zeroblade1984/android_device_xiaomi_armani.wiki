@@ -21,7 +21,7 @@
 
 ### How to install
 **COMING FROM ANOTHER ROM**
-* Grab your Builds from the download page also check on [here](http://forum.xda-developers.com/android/software/app-minimal-gapps-gapps-lp-20150107-1-t2997368) for latest GAPPS(required to use this package)
+* Grab your Builds from the download page also check on [here](http://forum.xda-developers.com/android/software/app-minimal-gapps-gapps-lp-20150107-1-t2997368) for latest GAPPS(this package has been tested and being used by me personally) or you can go [here](http://opengapps.org/) (I also use this on my 64bit devices)
 * Upon finishing all downloads reboot to recovery(recommended recovery is TWRP)
 * Select Wipe -> Advanced Wipe -> Select CACHE,SYSTEM and DATA, Execute wipe!! Head back to main TWRP menu
 * Choose Install, locate the downloaded zip file from your Internal Storage or SD Card
@@ -30,7 +30,7 @@
 * Wait for 2-3 minutes Until phone completely boots and you see your Dock and you're done!!!
 
 **COMING FROM PREVIOUS BUILD**
-* Grab your Builds from the download page also check on [here](http://forum.xda-developers.com/android/software/app-minimal-gapps-gapps-lp-20150107-1-t2997368) for latest GAPPS(required to use this package)
+* Grab your Builds from the download page also check on [here](http://forum.xda-developers.com/android/software/app-minimal-gapps-gapps-lp-20150107-1-t2997368) for latest GAPPS(this package has been tested and being used by me personally) or you can go [here](http://opengapps.org/) (I also use this on my 64bit devices)
 * Upon finishing all downloads reboot to recovery(recommended recovery is TWRP)
 * Choose Install, locate the downloaded zip file from your Internal Storage or SD Card
 * Select the packages you want and begin Installation
@@ -42,6 +42,12 @@
 ***
 
 ### DOWNLOADS AND CHANGELOGS
+
+### September 11, 2015
+* Just a base merge to LP5.1.1_r16
+* full change log can be found [here](https://github.com/temasek/Changelogs/commits/cm-12.1)
+
+Download from [here](https://www.androidfilehost.com/?fid=24052804347812770)<br>
 
 ### September 10, 2015
 * Temasek v16.7
